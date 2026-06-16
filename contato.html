@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato — MultiFrios RS</title>
+  <meta name="description" content="Entre em contato com a MultiFrios RS. Solicite seu orçamento pelo WhatsApp ou preencha nosso formulário. Lajeado - RS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .logo { display: flex; flex-direction: column; align-items: center; gap: 0px; line-height: 1; }
+    .logo img { mix-blend-mode: screen; height: 38px; width: auto; }
+    .logo-text { font-family: 'Inter', sans-serif; font-size: 0.7rem; font-weight: 600; color: #ffffff; letter-spacing: 1.5px; text-transform: uppercase; margin-top: 0; }
+    .hero-logo { margin-bottom: 20px; text-align: center; }
+    .hero-logo img { height: 100px; width: auto; display: inline-block; mix-blend-mode: screen; }
+    .hero-logo-text { font-family: 'Inter', sans-serif; font-size: 1.5rem; font-weight: 700; color: #ffffff; letter-spacing: 3px; margin-top: 2px; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+    @media (max-width: 768px) { .hero-logo img { height: 80px; } .hero-logo-text { font-size: 1.2rem; } }
+    @media (max-width: 480px) { .hero-logo img { height: 60px; } .hero-logo-text { font-size: 1rem; } }
+  </style>
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">
+    <img src="https://adapta-one-prod.s3.sa-east-1.amazonaws.com/tiagorobertto%40hotmail.com/png/Adobe-Express---file.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA3FLD6RMYLYFE2L2Q%2F20260616%2Fsa-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260616T172521Z&X-Amz-Expires=3600&X-Amz-Signature=5bd4b993e591259bc26f78908db5daf3c5d510ea646423dc233e3fd9ba989e0e&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject" alt="MultiFrios RS" onerror="this.style.display='none'">
+    <span class="logo-text">MultiFrios</span>
+  </a>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="servicos.html">Serviços</a></li>
+    <li><a href="contato.html" class="active">Contato</a></li>
+    <li class="header-social">
+      <a href="https://www.instagram.com/multifrios.rs/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/5551983110052" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </li>
+  </ul>
+</header>
+<section class="banner-interno">
+  <div class="hero-logo fade-in">
+    <img src="https://adapta-one-prod.s3.sa-east-1.amazonaws.com/tiagorobertto%40hotmail.com/png/Adobe-Express---file.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA3FLD6RMYLYFE2L2Q%2F20260616%2Fsa-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260616T172521Z&X-Amz-Expires=3600&X-Amz-Signature=5bd4b993e591259bc26f78908db5daf3c5d510ea646423dc233e3fd9ba989e0e&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject" alt="MultiFrios">
+    <div class="hero-logo-text">MultiFrios</div>
+  </div>
+  <h1 class="fade-in">Entre em Contato</h1>
+  <p class="breadcrumb fade-in"><a href="index.html">Home</a> > <span>Contato</span></p>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="contato-grid">
+      <div class="contato-form fade-in">
+        <h2>Envie sua Mensagem</h2>
+        <form id="contact-form">
+          <div class="form-group"><label for="nome">Nome completo *</label><input type="text" id="nome" name="nome" placeholder="Seu nome" required></div>
+          <div class="form-group"><label for="email">E-mail *</label><input type="email" id="email" name="email" placeholder="seu@email.com" required></div>
+          <div class="form-group"><label for="telefone">Telefone *</label><input type="tel" id="telefone" name="telefone" placeholder="(51) 99999-9999" required></div>
+          <div class="form-group"><label for="assunto">Assunto</label><select id="assunto" name="assunto"><option value="orcamento">Solicitar Orçamento</option><option value="duvida">Dúvida</option><option value="suporte">Suporte Técnico</option><option value="outro">Outro</option></select></div>
+          <div class="form-group"><label for="mensagem">Mensagem *</label><textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva seu projeto ou sua necessidade..." required></textarea></div>
+          <button type="submit" class="btn-primary" style="border:none;cursor:pointer;width:100%;font-size:1rem"><i class="fas fa-paper-plane"></i> Enviar Mensagem</button>
+        </form>
+      </div>
+      <div class="contato-info fade-in">
+        <div class="info-card">
+          <h3>Informações</h3>
+          <div class="info-item"><div class="icon"><i class="fab fa-whatsapp"></i></div><div class="text"><h4>WhatsApp</h4><p>(51) 98311-0052</p></div></div>
+          <div class="info-item"><div class="icon"><i class="fab fa-instagram"></i></div><div class="text"><h4>Instagram</h4><p>@multifrios.rs</p></div></div>
+          <div class="info-item"><div class="icon"><i class="fas fa-envelope"></i></div><div class="text"><h4>E-mail</h4><p>vendas.multifrios@gmail.com</p></div></div>
+          <div class="info-item"><div class="icon"><i class="fas fa-map-marker-alt"></i></div><div class="text"><h4>Localização</h4><p>Lajeado — RS</p></div></div>
+          <a href="https://wa.me/5551983110052" target="_blank" class="btn-whatsapp" style="margin-top:20px;display:block;text-align:center"><i class="fab fa-whatsapp"></i> Falar Agora</a>
+        </div>
+        <div class="info-card">
+          <h3>Redes Sociais</h3>
+          <p style="margin-bottom:16px;color:#64748b">Acompanhe a MultiFrios nas redes sociais:</p>
+          <a href="https://www.instagram.com/multifrios.rs/" target="_blank" class="btn-primary" style="display:block;text-align:center;background:#E4405F;background-image:none"><i class="fab fa-instagram"></i> @multifrios.rs</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section-light" style="padding:40px 5%">
+  <div class="container" style="text-align:center">
+    <h2 class="section-title fade-in" style="font-size:1.5rem">Onde Estamos</h2>
+    <div class="fade-in" style="margin-top:20px;border-radius:12px;overflow:hidden;box-shadow:0 4px 6px rgba(0,0,0,0.05)">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110772.25230342935!2d-51.47227794335936!3d-29.450480600000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x951bc419132c9e29%3A0xcdb0e18aa2d71f25!2sLajeado%2C%20RS!5e0!3m2!1spt-BR!2sbr!4v1" width="100%" height="350" style="border:0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização MultiFrios RS"></iframe>
+    </div>
+  </div>
+</section>
+<section class="cta-section fade-in">
+  <div class="container">
+    <h2>Solicite seu Orçamento</h2>
+    <p>Entre em contato agora e peça um orçamento personalizado para seu projeto.</p>
+    <a href="https://wa.me/5551983110052" target="_blank" class="btn-whatsapp" style="font-size:1.1rem;padding:18px 40px"><i class="fab fa-whatsapp"></i> Falar no WhatsApp</a>
+  </div>
+</section>
+<a href="https://wa.me/5551983110052" target="_blank" class="whatsapp-float" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i><span class="tooltip">Fale conosco!</span></a>
+<footer>
+  <div class="footer-main">
+    <div class="footer-col"><div class="footer-logo"><img src="https://adapta-one-prod.s3.sa-east-1.amazonaws.com/tiagorobertto%40hotmail.com/png/Adobe-Express---file.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA3FLD6RMYLYFE2L2Q%2F20260616%2Fsa-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260616T172521Z&X-Amz-Expires=3600&X-Amz-Signature=5bd4b993e591259bc26f78908db5daf3c5d510ea646423dc233e3fd9ba989e0e&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject" alt="MultiFrios RS" style="height:44px" onerror="this.style.display='none'"></div><p>Especialistas em refrigeração comercial e móveis sob medida.</p><div class="footer-social"><a href="https://wa.me/5551983110052" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a><a href="https://www.instagram.com/multifrios.rs/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a></div></div>
+    <div class="footer-col"><h3>Navegação</h3><a href="index.html">Home</a><br><a href="servicos.html">Serviços</a><br><a href="contato.html">Contato</a></div>
+    <div class="footer-col"><h3>Serviços</h3><a href="servicos.html">Cozinhas</a><br><a href="servicos.html">Geladeiras</a><br><a href="servicos.html">Expositores</a><br><a href="servicos.html">Móveis MDF</a><br><a href="servicos.html">Câmaras Frias</a></div>
+    <div class="footer-col"><h3>Contato</h3><p><i class="fab fa-whatsapp" style="margin-right:6px;color:#25d366"></i> (51) 98311-0052</p><p><i class="fab fa-instagram" style="margin-right:6px;color:#E85D3A"></i> @multifrios.rs</p><p><i class="fas fa-map-marker-alt" style="margin-right:6px;color:#E85D3A"></i> Lajeado — RS</p></div>
+  </div>
+  <div class="footer-bottom"><p>&copy; <span id="year"></span> MultiFrios RS. Todos os direitos reservados.</p><p>multifriosrs.com.br</p></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

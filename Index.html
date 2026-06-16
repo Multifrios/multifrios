@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MultiFrios RS — Soluções em Refrigeração Comercial e Móveis em MDF</title>
+  <meta name="description" content="MultiFrios RS - Projetos e instalações sob medida para supermercados, padarias, restaurantes, lojas de conveniência e diversos segmentos comerciais, com soluções funcionais, modernas e pensadas para o seu negócio. Também desenvolvemos móveis sob medida, unindo praticidade, resistência e acabamento de alto padrão para sua casa ou seu negócio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* === CARROSSEL DA SEÇÃO SOBRE === */
+    .about-carousel {
+      position: relative;
+      width: 100%;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+    .about-carousel .slides {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4/3;
+    }
+    .about-carousel .slides img {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+    .about-carousel .slides img.active {
+      opacity: 1;
+    }
+    .about-carousel .dots {
+      position: absolute;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 8px;
+      z-index: 2;
+    }
+    .about-carousel .dots button {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 2px solid rgba(255,255,255,0.7);
+      background: transparent;
+      cursor: pointer;
+      padding: 0;
+      transition: var(--transition);
+    }
+    .about-carousel .dots button.active {
+      background: var(--secondary);
+      border-color: var(--secondary);
+    }
+  </style>
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">
+    <img src="https://adapta-one-prod.s3.sa-east-1.amazonaws.com/tiagorobertto%40hotmail.com/png/Adobe-Express---file.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA3FLD6RMYLYFE2L2Q%2F20260616%2Fsa-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260616T181046Z&X-Amz-Expires=3600&X-Amz-Signature=51f304bdeee2a9a414f6ada0a09e0383e8a2aa0e51c44a6b5f18a2f9df917c78&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject" alt="MultiFrios RS" onerror="this.parentElement.innerHTML='<i class=\'fas fa-snowflake\' style=\'color:#E85D3A;font-size:1.3rem\'></i> MultiFrios'">
+    <span class="logo-text">MultiFrios</span>
+  </a>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="servicos.html">Serviços</a></li>
+    <li><a href="contato.html">Contato</a></li>
+    <li class="header-social">
+      <a href="https://www.instagram.com/multifrios.rs/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/5551983110052" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </li>
+  </ul>
+</header>
+<section class="hero-carousel">
+  <div class="carousel-slide active" style="background-image: url('https://generated-images.adapta.one/tiagorobertto%40hotmail.com/019ecc5f-ebec-7208-bd32-c78e0ac0addf/2026-06-15T20-27-56-961Z_Original_user_intent_Professional_commercial_kitc.png')"></div>
+  <div class="carousel-slide" style="background-image: url('https://generated-images.adapta.one/tiagorobertto%40hotmail.com/019ecc5f-ebec-7208-bd32-c78e0ac0addf/2026-06-15T20-28-16-999Z_Original_user_intent_Modern_commercial_refrigerat.png')"></div>
+  <div class="carousel-slide" style="background-image: url('https://generated-images.adapta.one/tiagorobertto%40hotmail.com/019ecc5f-ebec-7208-bd32-c78e0ac0addf/2026-06-15T20-28-36-727Z_Original_user_intent_Brazilian_commercial_furnitu.png')"></div>
+  <div class="carousel-slide" style="background-image: url('https://generated-images.adapta.one/tiagorobertto%40hotmail.com/019ecc5f-ebec-7208-bd32-c78e0ac0addf/2026-06-15T20-28-55-209Z_Original_user_intent_Artisanal_Brazilian_bakery_a.png')"></div>
+  <div class="carousel-overlay"></div>
+  <div class="carousel-content">
+    <div class="hero-logo fade-in">
+      <img src="https://adapta-one-prod.s3.sa-east-1.amazonaws.com/tiagorobertto%40hotmail.com/png/Adobe-Express---file.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA3FLD6RMYLYFE2L2Q%2F20260616%2Fsa-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260616T181046Z&X-Amz-Expires=3600&X-Amz-Signature=51f304bdeee2a9a414f6ada0a09e0383e8a2aa0e51c44a6b5f18a2f9df917c78&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject" alt="MultiFrios">
+      <div class="hero-logo-text">MultiFrios</div>
+    </div>
+    <h1 class="fade-in">Soluções em <span class="highlight">Instalações</span> Comerciais</h1>
+    <p class="fade-in">Projetos e instalações personalizadas para supermercados, padarias, restaurantes, lojas de conveniência e diversos outros segmentos. Também desenvolvemos soluções em móveis sob medida para ambientes residenciais e comerciais, unindo funcionalidade, estética e praticidade em cada projeto.</p>
+    <div class="carousel-cta fade-in">
+      <a href="https://wa.me/5551983110052" target="_blank" class="btn-primary"><i class="fab fa-whatsapp"></i> Solicite um Orçamento sem Compromisso</a>
+    </div>
+    <p class="carousel-whatsapp-small fade-in"><i class="fab fa-whatsapp"></i> Atendimento rápido: (51) 98311-0052</p>
+    <div class="carousel-categories fade-in">
+      <span>Supermercados</span>
+      <span>Padarias</span>
+      <span>Restaurantes</span>
+      <span>Açougues</span>
+      <span>Móveis MDF</span>
+    </div>
+  </div>
+  <div class="carousel-arrows">
+    <button class="prev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+    <button class="next" aria-label="Próximo"><i class="fas fa-chevron-right"></i></button>
+  </div>
+  <div class="carousel-dots">
+    <button class="active" aria-label="Slide 1"></button>
+    <button aria-label="Slide 2"></button>
+    <button aria-label="Slide 3"></button>
+    <button aria-label="Slide 4"></button>
+  </div>
+</section>
+<section class="trust-section fade-in" id="porque">
+  <div class="container">
+    <h2 class="section-title">Por que confiar na MultiFrios?</h2>
+    <p class="section-subtitle">Conhecimento técnico e compromisso com cada projeto</p>
+    <div class="trust-grid">
+      <div class="trust-item"><div class="icon"><i class="fas fa-check-circle"></i></div><p><strong>Experiência no mercado</strong> — São quase duas décadas de experiência em instalações comerciais e na comercialização de móveis sob medida, desenvolvendo soluções personalizadas para estabelecimentos comerciais com qualidade, funcionalidade e atenção aos detalhes.</p></div>
+      <div class="trust-item"><div class="icon"><i class="fas fa-check-circle"></i></div><p><strong>Projetos personalizados</strong> — Do conceito à execução, transformamos seu projeto em realidade, criando soluções inteligentes e projetos que funcionam de verdade no dia a dia.</p></div>
+      <div class="trust-item"><div class="icon"><i class="fas fa-check-circle"></i></div><p><strong>Qualidade indiscutível</strong> — Materiais de primeira linha e instalação profissional.</p></div>
+      <div class="trust-item"><div class="icon"><i class="fas fa-check-circle"></i></div><p><strong>Móveis em MDF sob medida</strong> — Para projetos comerciais e residenciais, unindo estética, funcionalidade e soluções pensadas para cada ambiente.</p></div>
+      <div class="trust-item"><div class="icon"><i class="fas fa-check-circle"></i></div><p><strong>Suporte ao cliente</strong> — Assistência contínua mesmo após a instalação</p></div>
+      <div class="trust-item"><div class="icon"><i class="fas fa-check-circle"></i></div><p><strong>Pontualidade</strong> — Compromisso com prazos reais, organização em cada etapa e entregas alinhadas ao que foi combinado.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section section-light" id="portfolio">
+  <div class="container">
+    <h2 class="section-title fade-in">Conheça nossos serviços</h2>
+    <p class="section-subtitle fade-in">Soluções completas para o seu negócio — Desde o preparo, conservação até a exposição de produtos.</p>
+    <div class="grid">
+      <div class="card fade-in"><div class="card-body"><div class="card-icon"><i class="fas fa-utensils"></i></div><h3>Cozinhas Industriais</h3><p>Coifas industriais sob medida, Mesas em aço inox, Cubas e pias industriais, Bancadas inox, Prateleiras inox, Estantes inox, Armários inox, Balcões de apoio, Balcões de Serviço, Carrinhos auxiliares, Lavatórios industriais e Tanques inox.</p><span class="card-link">Saiba mais <i class="fas fa-arrow-right"></i></span></div></div>
+      <div class="card fade-in"><div class="card-body"><div class="card-icon"><i class="fas fa-snowflake"></i></div><h3>Geladeiras Comerciais</h3><p>Balcões Refrigerados, Geladeiras para carnes, Ilhas de Congelados.</p><span class="card-link">Saiba mais <i class="fas fa-arrow-right"></i></span></div></div>
+      <div class="card fade-in"><div class="card-body"><div class="card-icon"><i class="fas fa-store"></i></div><h3>Expositores</h3><p>Auto Serviço, Visa Coolers, Cervejeiras. Design que valoriza seus produtos.</p><span class="card-link">Saiba mais <i class="fas fa-arrow-right"></i></span></div></div>
+      <div class="card fade-in"><div class="card-body"><div class="card-icon"><i class="fas fa-bread-slice"></i></div><h3>Linha Padaria</h3><p>Vitrines Refrigeradas, vitrines para panificação profissional, Armário de Pães abertos, Armário de Pães fechados, Expositores de Pães.</p><span class="card-link">Saiba mais <i class="fas fa-arrow-right"></i></span></div></div>
+      <div class="card fade-in"><div class="card-body"><div class="card-icon"><i class="fas fa-drumstick-bite"></i></div><h3>Linha Açougue</h3><p>Balcões refrigerados para açougues e peixarias.</p><span class="card-link">Saiba mais <i class="fas fa-arrow-right"></i></span></div></div>
+      <div class="card fade-in"><div class="card-body"><div class="card-icon"><i class="fas fa-temperature-low"></i></div><h3>Câmaras Frias</h3><p>Projetos e instalação de câmaras frigoríficas para armazenamento de alimentos perecíveis.</p><span class="card-link">Saiba mais <i class="fas fa-arrow-right"></i></span></div></div>
+      <div class="card fade-in"><div class="card-body"><div class="card-icon"><i class="fas fa-chair"></i></div><h3>Móveis Sob Medida (MDF ou Inox)</h3><p>Comercializamos cadeiras, gôndolas, bancos, fruteiras e móveis personalizados para seu estabelecimento comercial.</p><span class="card-link">Saiba mais <i class="fas fa-arrow-right"></i></span></div></div>
+      <div class="card fade-in"><div class="card-body"><div class="card-icon"><i class="fas fa-pencil-ruler"></i></div><h3>Projetos Personalizados</h3><p>Desenvolvemos o layout do seu espaço comercial do zero, com soluções inteligentes para cada ambiente.</p><span class="card-link">Saiba mais <i class="fas fa-arrow-right"></i></span></div></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="sobre">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image fade-in-left">
+        <div class="about-carousel">
+          <div class="slides">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800" alt="Equipe MultiFrios" class="active">
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800" alt="Projeto Comercial">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800" alt="Instalação">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800" alt="Planejamento">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800" alt="Resultado Final">
+          </div>
+          <div class="dots">
+            <button class="active" aria-label="Imagem 1"></button>
+            <button aria-label="Imagem 2"></button>
+            <button aria-label="Imagem 3"></button>
+            <button aria-label="Imagem 4"></button>
+            <button aria-label="Imagem 5"></button>
+          </div>
+        </div>
+      </div>
+      <div class="about-content fade-in-right">
+        <h2>Soluções completas para o seu negócio!</h2>
+        <p>A <strong>MultiFrios RS</strong> é especialista em instalações comerciais personalizadas. Atendemos supermercados, padarias, restaurantes e outros estabelecimentos com projetos sob medida.</p>
+        <p>Além da refrigeração, também desenvolvemos e comercializamos <strong>móveis sob medida (MDF)</strong> para comércios: cadeiras, gôndolas expositoras, bancos e muito mais — tudo personalizado para valorizar seu espaço.</p>
+        <p>Nossa equipe está pronta para transformar seu espaço comercial em um ambiente organizado, funcional e profissional.</p>
+        <a href="https://wa.me/5551983110052" target="_blank" class="btn-primary" style="margin-top:16px;display:inline-block"><i class="fab fa-whatsapp"></i> Fale Conosco</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cta-section fade-in">
+  <div class="container">
+    <h2>Fale conosco!</h2>
+    <p>Entre em contato e saiba qual a melhor solução para o seu negócio. Orçamento personalizado sem compromisso.</p>
+    <a href="https://wa.me/5551983110052" target="_blank" class="btn-whatsapp" style="font-size:1.1rem;padding:18px 40px"><i class="fab fa-whatsapp"></i> (51) 98311-0052</a>
+  </div>
+</section>
+<a href="https://wa.me/5551983110052" target="_blank" class="whatsapp-float" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i><span class="tooltip">Fale conosco!</span></a>
+<footer>
+  <div class="footer-main">
+    <div class="footer-col">
+      <div class="footer-logo">
+        <img src="https://adapta-one-prod.s3.sa-east-1.amazonaws.com/tiagorobertto%40hotmail.com/png/Adobe-Express---file.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA3FLD6RMYLYFE2L2Q%2F20260616%2Fsa-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260616T181046Z&X-Amz-Expires=3600&X-Amz-Signature=51f304bdeee2a9a414f6ada0a09e0383e8a2aa0e51c44a6b5f18a2f9df917c78&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject" alt="MultiFrios RS" style="height:44px" onerror="this.style.display='none'">
+      </div>
+      <p>Especialistas em refrigeração comercial e de móveis em MDF sob medida para supermercados, padarias, restaurantes, lojas de conveniência e muito mais.</p>
+      <div class="footer-social">
+        <a href="https://wa.me/5551983110052" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/multifrios.rs/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h3>Navegação</h3>
+      <a href="index.html">Home</a><br>
+      <a href="servicos.html">Serviços</a><br>
+      <a href="contato.html">Contato</a>
+    </div>
+    <div class="footer-col">
+      <h3>Serviços</h3>
+      <a href="servicos.html">Cozinhas Industriais</a><br>
+      <a href="servicos.html">Geladeiras Comerciais</a><br>
+      <a href="servicos.html">Expositores</a><br>
+      <a href="servicos.html">Móveis MDF</a><br>
+      <a href="servicos.html">Câmaras Frias</a>
+    </div>
+    <div class="footer-col">
+      <h3>Contato</h3>
+      <p><i class="fab fa-whatsapp" style="margin-right:6px;color:#25d366;font-size:0.85rem"></i> (51) 98311-0052</p>
+      <p><i class="fab fa-instagram" style="margin-right:6px;color:#E85D3A;font-size:0.85rem"></i> @multifrios.rs</p>
+      <p><i class="fas fa-map-marker-alt" style="margin-right:6px;color:#E85D3A;font-size:0.85rem"></i> Lajeado — RS</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> MultiFrios RS. Todos os direitos reservados.</p>
+    <p><a href="https://www.instagram.com/multifrios.rs/" target="_blank" style="color:rgba(255,255,255,0.35)">@multifrios.rs</a></p>
+  </div>
+</footer>
+<script>
+// === CARROSSEL AUTOMÁTICO DA SEÇÃO SOBRE ===
+(function() {
+  const carousel = document.querySelector('.about-carousel');
+  if (!carousel) return;
+  const slides = carousel.querySelectorAll('.slides img');
+  const dots = carousel.querySelectorAll('.dots button');
+  let current = 0;
+  let interval;
+
+  function goTo(index) {
+    slides.forEach(s => s.classList.remove('active'));
+    dots.forEach(d => d.classList.remove('active'));
+    slides[index].classList.add('active');
+    dots[index].classList.add('active');
+    current = index;
+  }
+
+  function next() {
+    goTo((current + 1) % slides.length);
+  }
+
+  function startAuto() {
+    interval = setInterval(next, 4000);
+  }
+
+  function resetAuto() {
+    clearInterval(interval);
+    startAuto();
+  }
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => { goTo(i); resetAuto(); });
+  });
+
+  startAuto();
+})();
+
+// === SCRIPT ORIGINAL DO SITE ===
+// (mantendo compatibilidade com o script.js existente)
+</script>
+<script src="script.js"></script>
+</body>
+</html>
